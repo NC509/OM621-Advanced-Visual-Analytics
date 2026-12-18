@@ -5,25 +5,25 @@ In this assignment we want to continue with the idea of Transportation Cost Esti
 ## Data
 The provided data contained the following features and observations: 
 
-site: a four-character code for the manufacturing site.
-mode: the primary mode of transportation, including the following levels:
-    "exp_air": Expedited Air
-    "std_air": Standard Air
-    "full_container_load": Full Container Load
-    "less_container_load": Less Than Container Load
-    "truck_load": Full Truck Load
-    "less_truck_load": Less Than Truck Load
-    "parcel_grund": Parcel Ground
-    "parcel_air": Parcel Air
-    "other"
-region: the big transportation regions, including the following levels:
-    "AMER": North, Central, and South America
-    "APAC": Asia Pacific region
-    "EMEA": Europe, the Middle East, and Africa
-destination: the destination city
-shipping_date: The YYYY-MM-DD date of shipment
-invoice_date: The YYYY-MM-DD date of the invoice received
-usda_invoice_amount: US Dollar adjusted invoice
+- site: a four-character code for the manufacturing site.
+- mode: the primary mode of transportation, including the following levels:
+    - "exp_air": Expedited Air
+    - "std_air": Standard Air
+    - "full_container_load": Full Container Load
+    - "less_container_load": Less Than Container Load
+    - "truck_load": Full Truck Load
+    - "less_truck_load": Less Than Truck Load
+    - "parcel_grund": Parcel Ground
+    - "parcel_air": Parcel Air
+    - "other"
+- region: the big transportation regions, including the following levels:
+    - "AMER": North, Central, and South America
+    - "APAC": Asia Pacific region
+    - "EMEA": Europe, the Middle East, and Africa
+- destination: the destination city
+- shipping_date: The YYYY-MM-DD date of shipment
+- invoice_date: The YYYY-MM-DD date of the invoice received
+- usda_invoice_amount: US Dollar adjusted invoice
 
 ## Goal:
 Our goal is to discover and visualize historical findings within this data set that answers the following questions: 
