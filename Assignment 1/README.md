@@ -12,7 +12,7 @@ In this assignment our goal is to choose a company/ local business to practice o
 7. What do you envision as a successful solution for this business problem?
 
 ## Company: 
-I chose to use Best Buy in the San Diego county in California as my example company in a fictitious scenario regarding delivery operations impeding on customer satisfaction. 
+I chose to use Best Buy in the San Diego county in California as my example company. I created a fictitious scenario regarding delivery performance impeding on inventory operations and customer satisfaction. 
 
 ## Report: 
 To see my report, please view the document attached within this folder. 
