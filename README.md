@@ -44,7 +44,7 @@ the company to either change negotiations of contracts between companies or find
 restructure the operation to reduce the loss of money and time.
 
 ### View more
-To view my entire report for this assignment, please of to my [OM621 Repository](https://github.com/NC509/OM621-Advanced-Visual-Analytics).
+To view my entire report for this assignment, please of to my [OM621 Assignment 1](https://github.com/NC509/OM621-Advanced-Visual-Analytics/tree/main/Assignment%201).
 
 ## Assignment 2: 
 In this assignment we want to continue with the idea of Transportation Cost Estimation and Forecasting task from the previous assignment. In the first assignment we focused on the essential context, but now we want to apply this to given transaction data. We have this dataset from a data partner at the request of our main stakeholder, the director of supply chain.
@@ -82,7 +82,7 @@ TR_TS
 <img width="600" height="600" alt="Invoice Amount Overtime by Shipping Date" src="https://github.com/user-attachments/assets/91368415-1d87-46a8-899b-21a1c1647528" />
 
 
-To see more of this assignment, please view my [OM621 Repository](https://github.com/NC509/OM621-Advanced-Visual-Analytics).
+To see more of this assignment, please view my [OM621 Assignment 2](https://github.com/NC509/OM621-Advanced-Visual-Analytics/tree/main/Assignment%202).
 
 
 ## Assignment 3: 
@@ -121,3 +121,7 @@ These pages are the following:
 
 # Conclusion
 Through these assignments we were able to learn the process of telling a story through data. We traverse this practice by laying out the logical thinking in the problem through assessing who our audience is, how can we make a solution, what tools we need to solve this, and lastly how to tell that story. In doing this we understand the historical trends as well the  possibilities that may occur in the future. 
+
+View all the content in [My OM621 Repository](https://github.com/NC509/OM621-Advanced-Visual-Analytics)
+
+[Back to main page](https://nc509.github.io/)
