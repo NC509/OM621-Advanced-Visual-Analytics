@@ -1,12 +1,12 @@
 # OM621-Advanced-Visual-Analytics
 
 ## Background
-This is the work that I have completed for my OM621: Advanced Visual Analytics from my Master of Science Business Analytics program. In this Repository we will go over my assignments that has allowed me to practice story telling with data. The first assignment was a practice of gathering essential narrative context within a fictitious example of a local company having an inventory issue, causing customer satisfaction to decrease.
+This is the work that I have completed for my OM621: Advanced Visual Analytics from my Master of Science Business Analytics program. In this Repository we will go over my assignments that has allowed me to practice story telling with data. 
 
 # Assignments 
 
 ## Assignment 1: 
-In this assignment our goal is to choose a company/ local business to practice our story telling structure. Our goal is to provide essential context artifacts such as: "Who, What, and How", 3-minute pitch, the big idea sheets, and a story board.
+The first assignment was a practice of gathering essential narrative context within a fictitious example of a local company having an inventory issue, causing customer satisfaction to decrease. Our goal is to choose a company/ local business to practice our story telling structure. Our goal is to provide essential context artifacts such as: "Who, What, and How", 3-minute pitch, the big idea sheets, and a story board.
 
 ### The Story
 The San Diego Best Buy store region has been suffering major product delays. These
